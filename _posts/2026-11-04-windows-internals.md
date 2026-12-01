@@ -10,7 +10,7 @@ Este es el principio de lo que se espera que sea una larga serie documentando y 
 
 Puede que en algunos casos use contenido supervisado por IA para que algunos conceptos queden mejor explicados, me explico, no son posts generados por una Inteligencia Artificial, soy yo (David, un humano) el que escribe estos artículos. Simplemente no descarto que en algunos casos que no sepa como transmitir algo, le pregunte a un chat de IA cómo enseñarlo y plasmarlo mejor. Era un disclaimer que quería hacer, sinceridad ante todo. 
 
-Disculpen por el tocho que se viene, he intentado incluir técnicas interesantes por el final de este artículo, a modo de casos prácticos. Os adelanto que el siguiente post va a ser sobre EDR Internals, así que se viene otro Conde de Montecristo hecho artículo.
+Disculpen por el tocho que se viene, he intentado incluir técnicas interesantes por el final de este artículo, a modo de casos prácticos. Os adelanto que el siguiente post va a ser sobre API Hooking, así que se viene otro Conde de Montecristo hecho artículo.
 
 ## User Mode y Kernel Mode
 
