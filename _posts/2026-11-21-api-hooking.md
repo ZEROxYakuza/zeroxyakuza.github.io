@@ -102,23 +102,23 @@ En el ámbito ofensivo, el hooking puede utilizarse para modificar o controlar e
 
 Algunos escenarios habituales:
 
-1. Evasión de mecanismos de seguridad
+- Evasión de mecanismos de seguridad
 
 Un malware puede interceptar determinadas funciones para manipular lo que otras herramientas observan o para alterar el comportamiento de ciertas operaciones.
 
-2. Manipulación de llamadas
+- Manipulación de llamadas
 
 Puede modificar parámetros de una función antes de invocar la implementación original.
 
-3. Intercepción de credenciales o información sensible
+- Intercepción de credenciales o información sensible
 
 Un proceso malicioso puede interceptar funciones relacionadas con operaciones de autenticación o manejo de información para observar datos que pasan por ellas.
 
-4. Manipulación de resultados
+- Manipulación de resultados
 
 Puede alterar valores de retorno para hacer que una operación parezca haber tenido éxito o fracaso.
 
-5. Instrumentación de procesos
+- Instrumentación de procesos
 
 En investigación de malware, el hooking también puede utilizarse para monitorizar el comportamiento de una aplicación.
 
