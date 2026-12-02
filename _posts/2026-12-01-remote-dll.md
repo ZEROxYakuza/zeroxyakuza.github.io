@@ -150,3 +150,5 @@ _END_FUNCTION:
 ---
 
 ## 3. DLL Injection
+
+(En proceso de redacción...)
