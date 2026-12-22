@@ -1,15 +1,15 @@
 title: ZEROxYakuza
-description: Independent research notes on Windows internals, vulnerability research, and application security.
+description: Penetration Tester
 author: David Fernández
 lang: en
-url: ""
+url: "https://zeroxyakuza.github.io"
 baseurl: ""
 github_profile: ""
 # Upload a personal photograph to assets/images/avatar.jpg, then set:
 # avatar: /assets/images/avatar.jpg
-avatar: ""
+avatar: "/assets/me.jpg"
 hero_title: Notes from the low-level side.
-hero_description: A technical notebook about the inner workings of software, vulnerability research, and the lessons learned along the way.
+hero_description: Independent research notes on Windows internals and vulnerability research.
 footer: Independent security research and technical writing.
 permalink: /posts/:title/
 markdown: kramdown
@@ -28,6 +28,5 @@ defaults:
     values:
       layout: post
 exclude:
-  - README.md
   - Gemfile
   - Gemfile.lock
