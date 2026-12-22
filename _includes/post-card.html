@@ -1,0 +1,19 @@
+{% assign article = include.article %}
+{% assign article_category = article.categories | first %}
+{% assign words = article.content | strip_html | number_of_words %}
+{% assign reading_time = words | plus: 219 | divided_by: 220 | at_least: 1 %}
+{% if include.featured %}
+<a class="featured" href="{{ article.url | relative_url }}">
+  <div class="featured-top"><span class="category-label">{{ article_category | default: "Research" | escape }}</span><span class="featured-label">Featured article</span></div>
+  <h3>{{ article.title | escape }}</h3>
+  <p>{{ article.description | default: article.excerpt | strip_html | truncatewords: 34 | escape }}</p>
+  <div class="metadata"><time datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%b %d, %Y" }}</time><span class="dot">·</span><span>{{ reading_time }} min read</span></div>
+</a>
+{% else %}
+<a class="post-row" href="{{ article.url | relative_url }}">
+  <div class="row-head"><span class="category-label">{{ article_category | default: "Research" | escape }}</span><time class="metadata" datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%b %d, %Y" }}</time></div>
+  <h3>{{ article.title | escape }}</h3>
+  <p>{{ article.description | default: article.excerpt | strip_html | truncatewords: 34 | escape }}</p>
+  <div class="metadata">{{ reading_time }} min read</div>
+</a>
+{% endif %}

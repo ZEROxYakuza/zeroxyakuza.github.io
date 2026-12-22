@@ -1,0 +1,17 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+<header class="page-header"><h1>Tags</h1><p>Explore the research journal by keyword.</p></header>
+{% assign groups = site.tags | sort %}
+<section class="taxonomy">
+  <nav class="tag-cloud" aria-label="All tags">
+    {% for group in groups %}<a class="tag-card" href="#{{ group[0] | slugify }}"><span>{{ group[0] | escape }}</span><span>{{ group[1].size }} {% if group[1].size == 1 %}article{% else %}articles{% endif %}</span></a>{% else %}<p class="empty">No tags yet.</p>{% endfor %}
+  </nav>
+  <div class="list-page taxonomy-list">
+    {% for group in groups %}
+    <section class="taxonomy-group" id="{{ group[0] | slugify }}"><h2>{{ group[0] | escape }}</h2>{% for article in group[1] %}{% include post-card.html article=article %}{% endfor %}</section>
+    {% endfor %}
+  </div>
+</section>

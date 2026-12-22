@@ -1,0 +1,17 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+---
+<header class="page-header"><h1>Archive</h1><p>All articles, organized by publication date.</p></header>
+<section class="list-page">
+  {% assign last_year = '' %}
+  {% for post in site.posts %}
+    {% assign year = post.date | date: '%Y' %}
+    {% if year != last_year %}
+      <h2 class="year-label">{{ year }}</h2>
+      {% assign last_year = year %}
+    {% endif %}
+    {% include post-card.html article=post %}
+  {% else %}<p class="empty">No articles yet.</p>{% endfor %}
+</section>

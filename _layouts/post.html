@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign category = page.categories | first %}
+{% assign words = content | strip_html | number_of_words %}
+{% assign reading_time = words | plus: 219 | divided_by: 220 | at_least: 1 %}
+<div class="post-wrap">
+  <div class="breadcrumbs"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><a href="{{ '/archive/' | relative_url }}">Archive</a><span>/</span><span>{{ category | default: "Research" | escape }}</span></div>
+  <header class="post-header">
+    {% if category %}<a class="category-label" href="{{ '/categories/' | relative_url }}#{{ category | slugify }}">{{ category | escape }}</a>{% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="post-description">{{ page.description | escape }}</p>{% endif %}
+    <div class="metadata"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %d, %Y" }}</time><span class="dot">·</span><span>{{ reading_time }} min read</span><span class="dot">·</span><span>{{ page.author | default: site.author | escape }}</span></div>
+    <div class="tags">{% for tag in page.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</div>
+  </header>
+  <div class="article-grid">
+    <article class="prose" data-article>{{ content }}</article>
+    <aside class="article-aside" id="article-toc"></aside>
+  </div>
+  <div class="post-end">
+    {% if page.next or page.previous %}<div class="neighbors">
+      {% if page.next %}<a href="{{ page.next.url | relative_url }}"><small>Newer article</small><span>{{ page.next.title | escape }}</span></a>{% endif %}
+      {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Older article</small><span>{{ page.previous.title | escape }}</span></a>{% endif %}
+    </div>{% endif %}
+    <a href="{{ '/archive/' | relative_url }}" class="text-link">Browse all articles →</a>
+  </div>
+</div>
