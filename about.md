@@ -14,10 +14,7 @@ This is my personal technical notebook. I use it to explore how software works, 
 - Windows internals and operating system architecture
 - Binary analysis and reverse engineering
 - Software vulnerability research
-- Application security and secure development
 
 ## Notes on responsible research
 
 The articles here are intended for learning and authorized research. Experiments should be carried out in controlled environments where you have permission to test.
-
-The sample articles included in this template can be replaced with your own writing.
