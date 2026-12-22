@@ -1,5 +1,5 @@
-title: ZEROxYakuza
-description: Penetration Tester
+title: David Fernández
+description: Independent security research and technical writing.
 author: David Fernández
 lang: en
 url: "https://zeroxyakuza.github.io"
@@ -10,7 +10,7 @@ github_profile: ""
 avatar: "/assets/me.jpg"
 hero_title: Notes from the low-level side.
 hero_description: Independent research notes on Windows internals and vulnerability research.
-footer: Independent security research and technical writing.
+footer: Penetration Tester
 permalink: /posts/:title/
 markdown: kramdown
 highlighter: rouge
