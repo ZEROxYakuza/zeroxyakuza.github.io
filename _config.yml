@@ -9,7 +9,7 @@ github_profile: ""
 # avatar: /assets/images/avatar.jpg
 avatar: "/assets/me.jpg"
 hero_title: Notes from the low-level side.
-hero_description: Independent research notes on iOS internals and vulnerability research.
+hero_description: Independent research notes on browser internals and vulnerability research.
 footer: Penetration Tester
 permalink: /posts/:title/
 markdown: kramdown
