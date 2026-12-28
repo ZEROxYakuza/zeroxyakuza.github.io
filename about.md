@@ -5,13 +5,13 @@ description: The author and the purpose behind this blog.
 permalink: /about/
 ---
 
-I'm David Fernández, a security professional with a particular interest in vulnerability research and iOS internals.
+I'm David Fernández, a security professional with a particular interest in vulnerability research and browser internals.
 
 This is my personal technical notebook. I use it to explore how software works, document experiments, and organize what I learn into articles that may help other researchers.
 
 ## Research interests
 
-- iOS internals and operating system architecture
+- Browser internals
 - Binary analysis and reverse engineering
 - Software vulnerability research
 
